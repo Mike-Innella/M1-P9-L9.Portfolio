@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mike Innella — Portfolio</title>
+    <meta
+      name="description"
+      content="Frontend-focused full-stack developer in Richmond, VA. React/Next.js, clean UX, and production-ready code."
+    />
+    <link rel="icon" href="assets/favicon.ico" />
+    <link rel="stylesheet" href="./ui/globals.css" />
+  </head>
+  <body class="page">
+    <!-- Header / Nav -->
+    <header class="header">
+      <a href="#home" class="header__brand">MI</a>
+      <button
+        class="header__theme-toggle"
+        id="themeToggle"
+        aria-label="Toggle theme"
+      >
+        ☀️
+      </button>
+      <button
+        class="header__menu"
+        aria-label="Toggle navigation"
+        id="navToggle"
+        aria-expanded="false"
+        aria-controls="nav"
+      >
+        ⋮
+      </button>
+      <nav class="nav" id="nav" data-state="closed">
+        <a class="nav__link" href="#about">About</a>
+        <a class="nav__link" href="#projects">Projects</a>
+        <a class="nav__link" href="#skills">Skills</a>
+        <a class="nav__link" href="#contact">Contact</a>
+        <a
+          class="nav__link nav__link--cta"
+          href="https://github.com/Mike-Innella"
+          target="_blank"
+          rel="noopener"
+          >GitHub</a
+        >
+      </nav>
+    </header>
+
+    <!-- Hero -->
+    <main id="home" class="hero">
+      <div class="hero__content container">
+        <div class="hero__text">
+          <h1 class="hero__title">Frontend-Focused Full-Stack Dev</h1>
+          <p class="hero__subtitle">
+            I build fast, clean interfaces and robust APIs. Based in
+            <strong>Richmond, VA</strong>.
+          </p>
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary">Recent Projects</a>
+            <a href="#contact" class="btn btn--ghost">Get in Touch</a>
+          </div>
+        </div>
+        <div class="hero__media">
+          <img
+            class="hero__avatar"
+            src="assets/headshotgithub.png"
+            alt="Mike Innella headshot"
+          />
+        </div>
+      </div>
+    </main>
+
+    <!-- About -->
+    <section id="about" class="section section--alt">
+      <div class="container">
+        <h2 class="section__title">About</h2>
+        <p class="section__lead">
+          I turn ideas into production-ready web apps. My focus is React/Next.js
+          on the front, with Node/Express on the back—clean UX, strong
+          accessibility, and code that’s easy to maintain.
+        </p>
+        <ul class="about__list">
+          <li class="about__item">
+            🔧 Clean, component-driven UI (React / Next.js)
+          </li>
+          <li class="about__item">🚀 Deploys on Vercel/Render with CI</li>
+          <li class="about__item">
+            🧪 Practical testing and linting standards
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section__title">Recent Projects</h2>
+
+        <div class="grid">
+          <!-- Project Card 1 -->
+          <article class="card">
+            <img
+              class="card__image"
+              src="./assets/thumbnails/summarist-thumb.png  "
+              alt="Summarist app thumbnail"
+            />
+            <div class="card__body">
+              <h3 class="card__title">Summarist (Clone)</h3>
+              <p class="card__text">
+                Next.js + Supabase clone with auth, audio player, and
+                subscription gating.
+              </p>
+            </div>
+          </article>
+
+          <!-- Project Card 2 -->
+          <article class="card">
+            <img
+              class="card__image"
+              src="./assets/thumbnails/howard-thumb.png"
+              alt="Howard Motor site thumbnail"
+            />
+            <div class="card__body">
+              <h3 class="card__title">Howard Motor</h3>
+              <p class="card__text">
+                Automotive service site. CRA/React frontend, Firebase backend,
+                EmailJS integration.
+              </p>
+            </div>
+          </article>
+
+          <!-- Project Card 3 -->
+          <article class="card">
+            <img
+              class="card__image"
+              src="./assets/thumbnails/tune-thumb.png"
+              alt="TuneIn app thumbnail"
+            />
+            <div class="card__body">
+              <h3 class="card__title">TuneIn</h3>
+              <p class="card__text">
+                Focus-music Pomodoro app (React/Vite/Tailwind) with custom
+                AI-generated tracks.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section section--alt">
+      <div class="container">
+        <h2 class="section__title">Skills</h2>
+        <ul class="skills">
+          <li class="skills__item">HTML</li>
+          <li class="skills__item">CSS</li>
+          <li class="skills__item">JavaScript</li>
+          <li class="skills__item">React</li>
+          <li class="skills__item">Next.js</li>
+          <li class="skills__item">Node.js</li>
+          <li class="skills__item">Express</li>
+          <li class="skills__item">Supabase</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section__title">Contact</h2>
+        <p class="section__lead">
+          Reach out for freelance, collabs, or full-time opportunities.
+        </p>
+        <div class="contact">
+          <a class="contact__link" href="mailto:mainnella@gmail.com"
+            >mainnella@gmail.com</a
+          >
+          <a
+            class="contact__link"
+            href="https://github.com/Mike-Innella"
+            target="_blank"
+            rel="noopener"
+            >GitHub</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer__inner">
+        <span class="footer__copy">© <span id="year"></span> Mike Innella</span>
+        <a class="footer__top" href="#home">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <script src="./functions/script.js"></script>
+  </body>
+</html>
